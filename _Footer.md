@@ -1,0 +1,1 @@
+[Simple Work](http://www.simplework.tk) is under `Mozilla Public License 2.0`
